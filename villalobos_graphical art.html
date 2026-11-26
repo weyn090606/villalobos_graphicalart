@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>7 SVG Art Combinations</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px; font-family: Arial, sans-serif; background: #f3f5f7; color: #222; }
+  h1 { text-align: center; margin: 0 0 8px; }
+  p { text-align: center; margin: 0 0 24px; color: #555; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; justify-items: center; }
+  figure { margin: 0; padding: 12px; background: white; border-radius: 10px; box-shadow: 0 2px 8px #0001; }
+  svg { width: 200px; height: 300px; display: block; border: 1px solid #ddd; }
+  figcaption { text-align: center; font-weight: bold; margin-top: 10px; font-size: 14px; }
+</style>
+</head>
+<body>
+<h1>SVG Art Combinations</h1>
+
+<div class="gallery">
+<figure>
+<svg width="200" height="300" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="300" fill="#fff"/>
+  <g stroke="#ff8f8b" stroke-width="4" fill="none">
+    <line x1="28" y1="40" x2="28" y2="260"/><line x1="28" y1="90" x2="160" y2="90"/>
+    <line x1="52" y1="145" x2="52" y2="255"/><line x1="52" y1="200" x2="178" y2="200"/>
+    <line x1="150" y1="40" x2="150" y2="265"/>
+  </g>
+  <g fill="#fff" stroke="#ff8f8b" stroke-width="10">
+    <circle cx="55" cy="58" r="31"/><circle cx="125" cy="58" r="26"/>
+    <circle cx="95" cy="150" r="29"/><circle cx="145" cy="130" r="34"/>
+    <circle cx="58" cy="220" r="29"/><circle cx="105" cy="250" r="34"/>
+  </g>
+  <g fill="#10b8b4">
+    <circle cx="55" cy="58" r="18"/><circle cx="125" cy="58" r="14"/>
+    <circle cx="95" cy="150" r="16"/><circle cx="145" cy="130" r="20"/>
+    <circle cx="58" cy="220" r="16"/><circle cx="105" cy="250" r="20"/>
+  </g>
+</svg><figcaption>1. Line and Circle</figcaption></figure>
+
+<figure>
+<svg width="200" height="300" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="300" fill="#ff8f8b"/>
+  <rect x="0" y="0" width="200" height="100" fill="#10b8b4"/>
+  <rect x="0" y="110" width="200" height="80" fill="#10b8b4"/>
+  <rect x="0" y="200" width="200" height="100" fill="#10b8b4"/>
+  <g fill="#ff8f8b">
+    <circle cx="28" cy="25" r="12"/><circle cx="85" cy="25" r="12"/><circle cx="145" cy="25" r="12"/>
+    <circle cx="58" cy="50" r="12"/><circle cx="112" cy="50" r="12"/><circle cx="172" cy="50" r="12"/>
+    <circle cx="28" cy="135" r="12"/><circle cx="85" cy="135" r="12"/><circle cx="145" cy="135" r="12"/>
+    <circle cx="58" cy="160" r="12"/><circle cx="112" cy="160" r="12"/><circle cx="172" cy="160" r="12"/>
+    <circle cx="28" cy="225" r="12"/><circle cx="85" cy="225" r="12"/><circle cx="145" cy="225" r="12"/>
+    <circle cx="58" cy="250" r="12"/><circle cx="112" cy="250" r="12"/><circle cx="172" cy="250" r="12"/>
+  </g>
+</svg><figcaption>2. Circle and Rectangle</figcaption></figure>
+
+<figure>
+<svg width="200" height="300" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="300" fill="#fff"/>
+  <g stroke-width="18" fill="none">
+    <polyline points="-15,30 25,70 65,30 105,70 145,30 185,70 225,30" stroke="#10b8b4"/>
+    <polyline points="-15,90 25,130 65,90 105,130 145,90 185,130 225,90" stroke="#ffcf36"/>
+    <polyline points="-15,150 25,190 65,150 105,190 145,150 185,190 225,150" stroke="#ff4c4c"/>
+    <polyline points="-15,210 25,250 65,210 105,250 145,210 185,250 225,210" stroke="#8b6e63"/>
+    <polyline points="-15,270 25,310 65,270 105,310 145,270 185,310 225,270" stroke="#10b8b4"/>
+  </g>
+  <g fill="#bfb5b2">
+    <circle cx="40" cy="105" r="14"/><circle cx="100" cy="105" r="14"/><circle cx="160" cy="105" r="14"/>
+    <circle cx="40" cy="165" r="14"/><circle cx="100" cy="165" r="14"/><circle cx="160" cy="165" r="14"/>
+    <circle cx="40" cy="225" r="14"/><circle cx="100" cy="225" r="14"/><circle cx="160" cy="225" r="14"/>
+  </g>
+</svg><figcaption>3. Polyline and Circle</figcaption></figure>
+
+<figure>
+<svg width="200" height="300" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="300" fill="#fff"/>
+  <g stroke-width="16">
+    <polygon points="-10,10 30,50 70,10 110,50 150,10 190,50 230,10" fill="none" stroke="#ff8f8b"/>
+    <polygon points="-10,65 30,105 70,65 110,105 150,65 190,105 230,65" fill="none" stroke="#10b8b4"/>
+    <polygon points="-10,120 30,160 70,120 110,160 150,120 190,160 230,120" fill="none" stroke="#ffcf36"/>
+    <polygon points="-10,175 30,215 70,175 110,215 150,175 190,215 230,175" fill="none" stroke="#ff4c4c"/>
+    <polygon points="-10,230 30,270 70,230 110,270 150,230 190,270 230,230" fill="none" stroke="#ff8f8b"/>
+  </g>
+  <g fill="#bfb5b2">
+    <ellipse cx="25" cy="92" rx="17" ry="30"/><ellipse cx="85" cy="92" rx="17" ry="30"/><ellipse cx="145" cy="92" rx="17" ry="30"/>
+    <ellipse cx="25" cy="202" rx="17" ry="30"/><ellipse cx="85" cy="202" rx="17" ry="30"/><ellipse cx="145" cy="202" rx="17" ry="30"/>
+  </g>
+</svg><figcaption>4. Polygon and Ellipse</figcaption></figure>
+
+<figure>
+<svg width="200" height="300" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="300" fill="#ff8f8b"/>
+  <g fill="#10b8b4">
+    <rect x="8" y="8" width="184" height="88"/><rect x="8" y="108" width="184" height="88"/><rect x="8" y="208" width="184" height="84"/>
+  </g>
+  <g fill="#ff8f8b">
+    <circle cx="28" cy="35" r="11"/><circle cx="55" cy="35" r="11"/><circle cx="82" cy="35" r="11"/><circle cx="109" cy="35" r="11"/><circle cx="136" cy="35" r="11"/><circle cx="163" cy="35" r="11"/>
+    <circle cx="28" cy="135" r="11"/><circle cx="55" cy="135" r="11"/><circle cx="82" cy="135" r="11"/><circle cx="109" cy="135" r="11"/><circle cx="136" cy="135" r="11"/><circle cx="163" cy="135" r="11"/>
+    <circle cx="28" cy="235" r="11"/><circle cx="55" cy="235" r="11"/><circle cx="82" cy="235" r="11"/><circle cx="109" cy="235" r="11"/><circle cx="136" cy="235" r="11"/><circle cx="163" cy="235" r="11"/>
+  </g>
+  <g stroke="#ff8f8b" stroke-width="4">
+    <line x1="28" y1="50" x2="28" y2="95"/><line x1="55" y1="50" x2="55" y2="95"/><line x1="82" y1="50" x2="82" y2="95"/><line x1="109" y1="50" x2="109" y2="95"/><line x1="136" y1="50" x2="136" y2="95"/><line x1="163" y1="50" x2="163" y2="95"/>
+    <line x1="28" y1="150" x2="28" y2="195"/><line x1="55" y1="150" x2="55" y2="195"/><line x1="82" y1="150" x2="82" y2="195"/><line x1="109" y1="150" x2="109" y2="195"/><line x1="136" y1="150" x2="136" y2="195"/><line x1="163" y1="150" x2="163" y2="195"/>
+    <line x1="28" y1="250" x2="28" y2="295"/><line x1="55" y1="250" x2="55" y2="295"/><line x1="82" y1="250" x2="82" y2="295"/><line x1="109" y1="250" x2="109" y2="295"/><line x1="136" y1="250" x2="136" y2="295"/><line x1="163" y1="250" x2="163" y2="295"/>
+  </g>
+</svg><figcaption>5. Circle, Line and Rectangle</figcaption></figure>
+
+<figure>
+<svg width="200" height="300" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="300" fill="#fff"/>
+  <g fill="#ff8f8b" stroke="#10b8b4" stroke-width="12">
+    <polygon points="5,5 65,5 100,45 65,85 100,125 65,165 5,165 40,125 5,85 40,45"/>
+    <polygon points="100,5 195,5 160,45 195,85 160,125 195,165 100,165 135,125 100,85 135,45"/>
+    <polygon points="5,175 65,175 100,215 65,255 100,295 5,295 40,255 5,215 40,195"/>
+    <polygon points="100,175 195,175 160,215 195,255 160,295 100,295 135,255 100,215 135,195"/>
+  </g>
+  <g fill="#10b8b4" stroke="#ff8f8b" stroke-width="8">
+    <polygon points="65,95 130,95 165,130 130,165 65,165 30,130"/>
+    <polygon points="65,205 130,205 165,240 130,275 65,275 30,240"/>
+  </g>
+</svg><figcaption>6. Polyline and Polygon</figcaption></figure>
+
+<figure>
+<svg width="200" height="300" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="300" fill="#ff8f8b"/>
+  <rect x="5" y="5" width="190" height="95" fill="#10b8b4"/>
+  <g stroke="#ff8f8b" stroke-width="5">
+    <line x1="28" y1="5" x2="28" y2="105"/><line x1="55" y1="5" x2="55" y2="105"/><line x1="82" y1="5" x2="82" y2="105"/><line x1="109" y1="5" x2="109" y2="105"/><line x1="136" y1="5" x2="136" y2="105"/><line x1="163" y1="5" x2="163" y2="105"/>
+  </g>
+  <g fill="#ff8f8b">
+    <circle cx="20" cy="45" r="13"/><circle cx="60" cy="65" r="16"/><circle cx="100" cy="45" r="13"/><circle cx="145" cy="65" r="17"/><circle cx="175" cy="45" r="12"/>
+  </g>
+  <circle cx="100" cy="90" r="23" fill="#8b6e63"/>
+  <g fill="#bfb5b2" stroke="#8b6e63" stroke-width="9">
+    <polyline points="-10,150 30,190 70,150 110,190 150,150 190,190 230,150" fill="none"/>
+    <polyline points="-10,205 30,245 70,205 110,245 150,205 190,245 230,205" fill="none"/>
+  </g>
+  <g fill="#ff8f8b" stroke="#10b8b4" stroke-width="7">
+    <polygon points="20,125 42,140 42,165 20,180 -2,165 -2,140"/>
+    <ellipse cx="100" cy="160" rx="20" ry="30"/>
+    <polygon points="160,125 182,140 182,165 160,180 138,165 138,140"/>
+  </g>
+  <g fill="#10b8b4" stroke="#ff8f8b" stroke-width="5">
+    <circle cx="30" cy="225" r="17"/><circle cx="75" cy="245" r="21"/><circle cx="125" cy="225" r="17"/><circle cx="170" cy="245" r="21"/>
+  </g>
+  <g stroke="#10b8b4" stroke-width="5" fill="none">
+    <polyline points="0,280 30,260 60,280 90,260 120,280 150,260 180,280 210,260"/>
+  </g>
+</svg><figcaption>7. All SVG Elements</figcaption></figure>
+</div>
+</body>
+</html>
